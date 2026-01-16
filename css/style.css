@@ -15,6 +15,9 @@ html,
 body {
     overflow-x: hidden;
 }
+html{
+    scroll-behavior: smooth;
+}
 ul{
     list-style: none;
 }
@@ -73,12 +76,10 @@ svg{
 button.main-menue{
     display: none;
     z-index: 10000;
-    position: fixed;
     right: 10px;
     top: 10px;
     background-color: transparent;
     font-size: 30px;
-    border: none;
     z-index: 103;
 }
 button.main-menue:hover + aside{
@@ -137,6 +138,7 @@ main{
     position: relative;
     left: 270px;
     width: calc(100% - 270px);
+    scroll-behavior: smooth;
 }
 @media screen and (min-width: 1200px) {
     .container{
